@@ -1,0 +1,9 @@
+{
+  "/": "pages/index.js",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/media": "pages/media.js",
+  "/message": "pages/message.js",
+  "/shared": "pages/shared.js",
+  "/users": "pages/users.js"
+}
